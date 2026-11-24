@@ -1,4 +1,4 @@
-from q_network import QNetwork, ReplayBuffer, select_action
+from .q_network import QNetwork, ReplayBuffer, select_action
 from .constrained_agent import (
     train_dqn,
     train_dqn_constrained,
